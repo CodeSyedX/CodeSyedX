@@ -221,7 +221,7 @@
     <rect class="cell" x="436" y="100" width="11" height="11" rx="2" fill="#0e4429" style="animation-delay: 0.51s;" />
     <rect class="cell" x="436" y="114" width="11" height="11" rx="2" fill="#0e4429" style="animation-delay: 0.525s;" />
     <rect class="cell" x="450" y="30" width="11" height="11" rx="2" fill="#0e4429" style="animation-delay: 0.45s;" />
-    <rect class="cell" x="450" y="44" width="11" height="11" rx="2" fill="#161b22" style="animation-delay: 0.465s;" />
+    <rect class="cell" x="450" y="44" width="11" height="11" rx="2" fill="#006d32" style="animation-delay: 0.465s;" />
     <rect class="cell" x="450" y="58" width="11" height="11" rx="2" fill="#161b22" style="animation-delay: 0.48s;" />
     <rect class="cell" x="450" y="72" width="11" height="11" rx="2" fill="#161b22" style="animation-delay: 0.495s;" />
     <rect class="cell" x="450" y="86" width="11" height="11" rx="2" fill="#161b22" style="animation-delay: 0.51s;" />
@@ -378,7 +378,7 @@
     <rect class="cell" x="758" y="44" width="11" height="11" rx="2" fill="#0e4429" style="animation-delay: 0.795s;" />
     <rect class="cell" x="758" y="58" width="11" height="11" rx="2" fill="#0e4429" style="animation-delay: 0.81s;" />
     <rect class="cell" x="758" y="72" width="11" height="11" rx="2" fill="#0e4429" style="animation-delay: 0.825s;" />
-  <text x="30" y="153" class="text">416 contributions in the last year</text>
+  <text x="30" y="153" class="text">420 contributions in the last year</text>
   <text x="642" y="153" class="text">Less</text>
   <rect x="672" y="144" width="11" height="11" rx="2" fill="#161b22" />
   <rect x="685" y="144" width="11" height="11" rx="2" fill="#0e4429" />
